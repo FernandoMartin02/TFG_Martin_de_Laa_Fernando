@@ -1,0 +1,142 @@
+(*
+T: FUNCTION_BLOCK DINAMIC_COMPLIANCE
+FW: NO
+CI#: 48
+QSL: 22
+QVE: 22
+QVPC: 22
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rVolume	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 8 0
+rPressure	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rCurrentTime	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rTimeSample	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rPrevTime	6	VAR	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rP	7	VAR	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rV	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rV_1	9	VAR	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rP_1	10	VAR	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rDiffP	11	VAR	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rDiffV	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rSamples	13	VAR	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rSumP	14	VAR	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rSumDP	15	VAR	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rSumV	16	VAR	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rSumDV	17	VAR	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+rCv	18	VAR	@TYP:10
+		     
+
+;
+
+@V 1 28 0
+rSamplesC	19	VAR	@TYP:10
+		     
+
+;
+
+@V 1 29 0
+rCp	20	VAR	@TYP:10
+		     
+
+;
+
+@V 1 30 0
+rSumC	21	VAR	@TYP:10
+		     
+
+;
+
+@V 1 35 0
+rDCompliance	22	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

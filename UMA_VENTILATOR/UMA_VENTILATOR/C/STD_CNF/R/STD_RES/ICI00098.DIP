@@ -1,0 +1,35 @@
+(*
+T: FUNCTION_BLOCK _MACHINE_CONTROL_DECODER
+FW: NO
+CI#: 98
+QSL: 31
+QVE: 31
+QVPC: 31
+QPar: 25
+QFBI: 1
+*)
+iMode	@IV 11	@TYP:3	VAR_OUTPUT
+rIE	@IV 21	@TYP:10	VAR_OUTPUT
+rKdExhalationPressure	@IV 17	@TYP:10	VAR_OUTPUT
+rKdInhalationPressure	@IV 16	@TYP:10	VAR_OUTPUT
+rKdInhalationVolume	@IV 25	@TYP:10	VAR_OUTPUT
+rKiExhalationPressure	@IV 15	@TYP:10	VAR_OUTPUT
+rKiInhalationPressure	@IV 13	@TYP:10	VAR_OUTPUT
+rKiInhalationVolume	@IV 24	@TYP:10	VAR_OUTPUT
+rKpExhalationPressure	@IV 14	@TYP:10	VAR_OUTPUT
+rKpInhalationPressure	@IV 12	@TYP:10	VAR_OUTPUT
+rKpInhalationVolume	@IV 23	@TYP:10	VAR_OUTPUT
+rMaxPressure	@IV 28	@TYP:10	VAR_OUTPUT
+rMaxTidalVolume	@IV 22	@TYP:10	VAR_OUTPUT
+rMinPressure	@IV 29	@TYP:10	VAR_OUTPUT
+rPeepPressure	@IV 19	@TYP:10	VAR_OUTPUT
+rPlateauPressure	@IV 18	@TYP:10	VAR_OUTPUT
+rRespiratoryFrequency	@IV 20	@TYP:10	VAR_OUTPUT
+rTidalVolume	@IV 30	@TYP:10	VAR_OUTPUT
+rValveMax	@IV 26	@TYP:10	VAR_OUTPUT
+rValveMin	@IV 27	@TYP:10	VAR_OUTPUT
+sInput	@IV 3	@STR:0	VAR_INPUT
+xDone	@IV 2	@TYP:1	VAR_OUTPUT
+xError	@IV 7	@TYP:1	VAR_OUTPUT
+xProgramStart	@IV 8	@TYP:1	VAR_OUTPUT
+xStart	@IV 1	@TYP:1	VAR_INPUT

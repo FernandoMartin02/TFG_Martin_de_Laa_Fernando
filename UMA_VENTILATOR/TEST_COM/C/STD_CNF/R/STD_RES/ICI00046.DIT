@@ -1,0 +1,94 @@
+(*
+T: FUNCTION_BLOCK ADAPTATIVE_PI
+FW: NO
+CI#: 46
+QSL: 14
+QVE: 14
+QVPC: 14
+QPar: 7
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rTau_est	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rTheta	3	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 17 0
+rMp	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rK_est	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rTsubida	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rKp_est	7	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 29 0
+rChi_est	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 30 0
+rChi_test	9	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-001
+;
+
+@V 1 31 0
+rChi_step	10	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 32 0
+rChi_max	11	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+
+@V 1 33 0
+rWn_est	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 34 0
+rError	13	VAR	@TYP:10
+		     
+
+;
+
+@V 1 39 0
+rKi_est	14	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

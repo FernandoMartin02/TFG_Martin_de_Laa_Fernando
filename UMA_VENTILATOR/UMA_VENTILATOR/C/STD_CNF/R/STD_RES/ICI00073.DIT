@@ -1,0 +1,112 @@
+(*
+T: FUNCTION_BLOCK RESPIRATORY_PHASE
+FW: NO
+CI#: 73
+QSL: 17
+QVE: 17
+QVPC: 17
+QPar: 13
+QFBI: 2
+*)
+@V 1 6 0
+xIsInspiration	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+xOn	2	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+rTimeLimit	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rInput	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rTarget	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rSecondInput	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rSecondMax	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rSecondMin	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rCurrentTime	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rPrevTime	10	VAR	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rTrig	11	VAR	@FB:56
+		     
+
+;
+
+@V 1 21 0
+rTrig2	12	VAR	@FB:56
+		     
+
+;
+
+@V 1 26 0
+xCycle	13	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 31 0
+xSave	14	VAR	@TYP:1
+		     
+
+;
+
+@V 1 36 0
+xOpen	15	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 37 0
+xOver	16	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 38 0
+xUnder	17	VAR_OUTPUT	@TYP:1
+		     
+
+;
+

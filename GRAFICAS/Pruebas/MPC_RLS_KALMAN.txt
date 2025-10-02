@@ -1,0 +1,16 @@
+Método            	Ventajas         		Desventajas
+
+
+1-MPC     	    	Predicción/optimizacion		Requiere modelo preciso
+			Menor esfuerzo válvulas		Mayora carga computacional
+
+
+2-RLS/PI adaptativo	Adaptable en Tiempo real	Sensible ruido
+			Menor carga/Adapta modelo	Genera peq oscilaciones
+
+3-RLS+KALMAN/PI		Filtro de ruidos		Mas complejo que RLS
+			Mas estable que RLS solo	Pequeño retraso en respuesta
+							Necesario ajustar R y Q
+
+
+Conclusión: MPC si el modelo es constante/ Kalman+RLS+PI para paciente generico

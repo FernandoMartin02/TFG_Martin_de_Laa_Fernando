@@ -1,0 +1,64 @@
+(*
+T: FUNCTION_BLOCK PI_CANONICO
+FW: NO
+CI#: 40
+QSL: 9
+QVE: 9
+QVPC: 9
+QPar: 7
+QFBI: 0
+*)
+@V 1 6 0
+rKi_est	1	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 7 0
+rKp_est	2	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rWn	3	VAR	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rZeta	4	VAR	@TYP:10
+		     
+@TYP:10# 9.00000000E-001
+;
+
+@V 1 18 0
+rK_est	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rTau_est	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rTs	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rTsubida	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+xStart	9	VAR_INPUT	@TYP:1
+		     
+
+;
+

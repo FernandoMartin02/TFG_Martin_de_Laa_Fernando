@@ -1,0 +1,202 @@
+(*
+T: FUNCTION_BLOCK CONTROL_PARAMETERS
+FW: NO
+CI#: 70
+QSL: 32
+QVE: 32
+QVPC: 32
+QPar: 32
+QFBI: 0
+*)
+@V 1 6 0
+iMode	1	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 7 0
+xIsInspiration	2	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+rPressure	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rVolume	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rPlateauPressure	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rPeepPressure	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rMaxPressure	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rTidalVolume	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rMaxTidalVolume	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rMinPressure	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rKpInspirationPressure	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rKiInspirationPressure	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rKdInspirationPressure	13	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rKpExpirationPressure	14	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rKiExpirationPressure	15	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rKdExpirationPressure	16	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rKpInspirationVolume	17	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rKiInspirationVolume	18	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rKdInspirationVolume	19	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rKpInspirationAuto	20	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rKiInspirationAuto	21	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+rKdInspirationAuto	22	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 28 0
+rKpExpirationAuto	23	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 29 0
+rKiExpirationAuto	24	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 30 0
+rKdExpirationAuto	25	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 35 0
+rRef	26	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 36 0
+rInput	27	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 37 0
+rUpLimit	28	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 38 0
+rLowLimit	29	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 39 0
+rKi	30	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 40 0
+rKp	31	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 41 0
+rKd	32	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

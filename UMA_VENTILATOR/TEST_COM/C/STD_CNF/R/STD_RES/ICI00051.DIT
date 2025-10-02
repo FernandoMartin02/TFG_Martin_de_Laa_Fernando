@@ -1,0 +1,82 @@
+(*
+T: FUNCTION_BLOCK GENERADOR_REF_INHALACION
+FW: NO
+CI#: 51
+QSL: 12
+QVE: 12
+QVPC: 12
+QPar: 9
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+xInhalacion	2	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 16 0
+rTIme	3	VAR	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rPrevTIme	4	VAR	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rDeltaTIme	5	VAR	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rPressure	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rT_inhalacion	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rT_exhalacion	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rMaxPressure	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+rMinPressure	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 28 0
+rCurrentTIme	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 33 0
+rUk	12	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

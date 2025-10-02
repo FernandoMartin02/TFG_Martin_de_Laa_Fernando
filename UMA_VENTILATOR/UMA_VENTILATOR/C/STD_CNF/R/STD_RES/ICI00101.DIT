@@ -1,0 +1,46 @@
+(*
+T: FUNCTION_BLOCK _DECODE_DATA
+FW: NO
+CI#: 101
+QSL: 6
+QVE: 6
+QVPC: 6
+QPar: 4
+QFBI: 0
+*)
+@V 1 6 0
+iSize	1	VAR	@TYP:3
+		     
+
+;
+
+@V 1 7 0
+iIndex	2	VAR	@TYP:3
+		     
+
+;
+
+@V 1 12 0
+output	3	VAR_OUTPUT	@STR:0
+		     
+
+;
+
+@V 1 13 0
+xDone	4	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 18 0
+arr_input	5	VAR_INPUT	@TYP:1024
+		     
+
+;
+
+@V 1 19 0
+xStart	6	VAR_INPUT	@TYP:1
+		     
+
+;
+

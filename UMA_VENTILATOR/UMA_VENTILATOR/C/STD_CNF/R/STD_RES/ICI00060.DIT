@@ -1,0 +1,268 @@
+(*
+T: FUNCTION_BLOCK PID_LIMITADO
+FW: NO
+CI#: 60
+QSL: 43
+QVE: 43
+QVPC: 43
+QPar: 19
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rInput	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 8 0
+rUpLimit	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rLowLimit	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rRef	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rRef_f	6	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 20 0
+rCurrentTime	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rKp	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rKi	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rKd	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rOutMax	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rIntMax	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rOutMin	13	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+xUpDown	14	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 32 0
+rError	15	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 33 0
+rEpsI	16	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 34 0
+rErrI	17	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 35 0
+rPrevError	18	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 36 0
+rN	19	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 37 0
+a0	20	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 38 0
+b0	21	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 39 0
+rdState	22	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 40 0
+ryPrev	23	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 41 0
+rdy	24	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 42 0
+rT_cycle	25	VAR	@TYP:10
+		     
+@TYP:10# 2.50000000E-002
+;
+
+@V 1 43 0
+rTau_sp	26	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-002
+;
+
+@V 1 44 0
+rAlpha_sp	27	VAR	@TYP:10
+		     
+
+;
+
+@V 1 45 0
+rPrevTime	28	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 46 0
+rIntegral	29	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 47 0
+rInitIntegral	30	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 52 0
+rControlIntegral	31	VAR_INPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 57 0
+rTerminoIntegral	32	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 58 0
+rDerivative	33	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 59 0
+rDeltaTime	34	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 64 0
+rOutput	35	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 69 0
+rUpMax	36	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+000
+;
+
+@V 1 70 0
+rOutputSat	37	VAR	@TYP:10
+		     
+
+;
+
+@V 1 71 0
+rOutputPrev	38	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 72 0
+rOutputUnsat	39	VAR	@TYP:10
+		     
+
+;
+
+@V 1 77 0
+Deriv	40	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 78 0
+Integ	41	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 79 0
+Prop	42	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 84 0
+prueba	43	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+

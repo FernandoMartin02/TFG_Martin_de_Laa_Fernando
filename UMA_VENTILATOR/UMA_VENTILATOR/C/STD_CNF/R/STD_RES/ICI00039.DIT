@@ -1,0 +1,88 @@
+(*
+T: FUNCTION_BLOCK DATA_STORAGE
+FW: NO
+CI#: 39
+QSL: 13
+QVE: 13
+QVPC: 13
+QPar: 10
+QFBI: 3
+*)
+@V 1 6 0
+xDone1	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+xDone2	2	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+xDone3	3	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 9 0
+rPlateau1	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rPlateau2	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rPlateau3	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rTrig1	7	VAR	@FB:56
+		     
+
+;
+
+@V 1 17 0
+rTrig2	8	VAR	@FB:56
+		     
+
+;
+
+@V 1 18 0
+rTrig3	9	VAR	@FB:56
+		     
+
+;
+
+@V 1 23 0
+rStored1	10	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rStored2	11	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rStored3	12	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+xDone	13	VAR_OUTPUT	@TYP:1
+		     
+
+;
+

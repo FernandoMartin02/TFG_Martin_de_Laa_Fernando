@@ -1,0 +1,112 @@
+(*
+T: FUNCTION_BLOCK _BREATH_DATA_ENCODER
+FW: NO
+CI#: 94
+QSL: 17
+QVE: 17
+QVPC: 17
+QPar: 15
+QFBI: 1
+*)
+@V 1 6 0
+xFlagDone	1	VAR	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+xDone	2	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 12 0
+sOutput	3	VAR_OUTPUT	@STR:0
+		     
+
+;
+
+@V 1 17 0
+iRespiratoryMode	4	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 18 0
+rPeepPressure	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rPeakPressure	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rPlateauPressure	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rTidalVolume	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rRespiratoryFrequency	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rInspiratoryConstant	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rExpiratoryConstant	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rstaticCompliance	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rDynamicCompliance	13	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+rInspirationResistance	14	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 28 0
+dTimestamp	15	VAR_INPUT	@TYP:4
+		     
+
+;
+
+@V 1 33 0
+rTrig	16	VAR	@FB:56
+		     
+
+;
+
+@V 1 38 0
+xStart	17	VAR_INPUT	@TYP:1
+		     
+
+;
+

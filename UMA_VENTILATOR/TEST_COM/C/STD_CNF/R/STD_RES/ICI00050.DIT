@@ -1,0 +1,160 @@
+(*
+T: FUNCTION_BLOCK RLS_NO_AUTO_RESET
+FW: NO
+CI#: 50
+QSL: 25
+QVE: 25
+QVPC: 25
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+rY_k1	1	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 7 0
+rU_k1	2	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 8 0
+rTheta1	3	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 9 0
+rTheta2	4	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 10 0
+rP11	5	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 11 0
+rP12	6	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 12 0
+rP21	7	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 13 0
+rP22	8	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 14 0
+rPhi1	9	VAR	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rPhi2	10	VAR	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rL1	11	VAR	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rL2	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rLambda	13	VAR	@TYP:10
+		     
+@TYP:10# 9.80000000E-001
+;
+
+@V 1 19 0
+rE_k	14	VAR	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rK_raw	15	VAR	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rTau_raw	16	VAR	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rDenom	17	VAR	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rT	18	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-001
+;
+
+@V 1 24 0
+rAlpha	19	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-001
+;
+
+@V 1 29 0
+rY_k	20	VAR_INPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 30 0
+rU_k	21	VAR_INPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 31 0
+xEnable	22	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 32 0
+xReset	23	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 37 0
+rK	24	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+
+@V 1 38 0
+rTau	25	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+

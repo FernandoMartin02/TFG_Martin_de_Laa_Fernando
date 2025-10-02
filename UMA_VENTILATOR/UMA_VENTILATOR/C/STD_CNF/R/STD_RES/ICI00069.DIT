@@ -1,0 +1,40 @@
+(*
+T: FUNCTION_BLOCK TIME_DISTRIBUTION
+FW: NO
+CI#: 69
+QSL: 5
+QVE: 5
+QVPC: 5
+QPar: 5
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rIe	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 8 0
+rRf	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rTi	4	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 2.00000000E+003
+;
+
+@V 1 14 0
+rTe	5	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 5.00000000E+003
+;
+

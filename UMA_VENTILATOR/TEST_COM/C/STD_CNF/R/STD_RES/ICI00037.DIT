@@ -1,0 +1,106 @@
+(*
+T: FUNCTION_BLOCK PI_CHR
+FW: NO
+CI#: 37
+QSL: 16
+QVE: 16
+QVPC: 16
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+xEnable	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+xReset	2	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+rK_est	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rTau_est	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rTheta	5	VAR	@TYP:10
+		     
+@TYP:10# 1.50000000E-002
+;
+
+@V 1 19 0
+rKp	6	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 20 0
+rKi	7	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rKp_new	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+adaptCounter	9	VAR	@TYP:3
+		     
+
+;
+
+@V 1 27 0
+adaptPeriod	10	VAR	@TYP:3
+		     
+
+;
+
+@V 1 28 0
+rTi_new	11	VAR	@TYP:10
+		     
+
+;
+
+@V 1 29 0
+rKi_new	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 30 0
+rKp_min	13	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-003
+;
+
+@V 1 31 0
+rKp_max	14	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+001
+;
+
+@V 1 32 0
+rKi_max	15	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+001
+;
+
+@V 1 33 0
+rKi_min	16	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-003
+;
+

@@ -1,0 +1,40 @@
+(*
+T: FUNCTION_BLOCK TEST_VALVULAS
+FW: NO
+CI#: 44
+QSL: 5
+QVE: 5
+QVPC: 5
+QPar: 5
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rValveOpen	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rValveInput	3	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rValveOutput	4	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+xFilling	5	VAR_INPUT	@TYP:1
+		     
+
+;
+

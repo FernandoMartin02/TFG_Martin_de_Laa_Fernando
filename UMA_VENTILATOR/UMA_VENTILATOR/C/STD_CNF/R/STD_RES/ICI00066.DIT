@@ -1,0 +1,310 @@
+(*
+T: FUNCTION_BLOCK RLS_INCREMENTAL
+FW: NO
+CI#: 66
+QSL: 50
+QVE: 50
+QVPC: 50
+QPar: 9
+QFBI: 0
+*)
+@V 1 6 0
+rDU_k	1	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 7 0
+rDY_k	2	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 8 0
+rDU_k1	3	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 9 0
+rDY_k1	4	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 10 0
+rTheta1	5	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 11 0
+rTheta2	6	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 12 0
+rP11	7	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 13 0
+rP12	8	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 14 0
+rP21	9	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 15 0
+rP22	10	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 16 0
+epsPred	11	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+
+@V 1 17 0
+rL1	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rL2	13	VAR	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rLambda	14	VAR	@TYP:10
+		     
+@TYP:10# 9.85000000E-001
+;
+
+@V 1 20 0
+rLambdaIdle	15	VAR	@TYP:10
+		     
+@TYP:10# 9.99000000E-001
+;
+
+@V 1 21 0
+rE_k	16	VAR	@TYP:10
+		     
+
+;
+
+@V 1 22 0
+rK_raw	17	VAR	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rTau_raw	18	VAR	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rDenom	19	VAR	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rK_Max	20	VAR	@TYP:10
+		     
+@TYP:10# 1.50000000E+001
+;
+
+@V 1 26 0
+rK_Min	21	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 27 0
+rTau_Max	22	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+000
+;
+
+@V 1 28 0
+rTau_min	23	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 29 0
+rT	24	VAR	@TYP:10
+		     
+@TYP:10# 2.50000000E-002
+;
+
+@V 1 30 0
+rlsActive	25	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 31 0
+iBlankCnt	26	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 32 0
+nBlankOpen	27	VAR	@TYP:3
+		     
+@TYP:3# 00#0006
+;
+
+@V 1 33 0
+okCounter	28	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 34 0
+rDU_Min	29	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-001
+;
+
+@V 1 35 0
+rDY_Min	30	VAR	@TYP:10
+		     
+@TYP:10# 3.00000000E-001
+;
+
+@V 1 36 0
+rU_CloseThresh	31	VAR	@TYP:10
+		     
+@TYP:10# 3.00000000E+001
+;
+
+@V 1 37 0
+rAlpha	32	VAR	@TYP:10
+		     
+@TYP:10# 2.00000000E-001
+;
+
+@V 1 38 0
+rAlphaBase	33	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E-002
+;
+
+@V 1 43 0
+rY_k	34	VAR_INPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 48 0
+rYf_k	35	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 49 0
+rYf_k1	36	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 54 0
+rU_k	37	VAR_INPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 59 0
+rU_k1	38	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 64 0
+xEnable	39	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 69 0
+rK	40	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+
+@V 1 70 0
+rTau	41	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 1.00000000E+000
+;
+
+@V 1 71 0
+rY_base	42	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 76 0
+rY_base_prev	43	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 77 0
+rDY_pred	44	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 82 0
+rY_pred_RLS	45	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 87 0
+xGate	46	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 88 0
+xOpenEdge	47	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 89 0
+xValveClosed	48	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 94 0
+okThreshold	49	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 95 0
+xReset	50	VAR_INPUT	@TYP:1
+		     
+
+;
+

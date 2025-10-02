@@ -1,0 +1,220 @@
+(*
+T: PROGRAM Main
+FW: NO
+CI#: 35
+QSL: 35
+QVE: 35
+QVPC: 35
+QPar: 0
+QFBI: 21
+*)
+@V 1 6 0
+_SEND_DATA_1	1	VAR	@FB:38
+		     
+
+;
+
+@V 1 7 0
+IP_CONNECT_1	2	VAR	@FB:39
+		     
+
+;
+
+@V 1 8 0
+xStart	3	VAR	@TYP:1
+		     
+
+;
+
+@V 1 9 0
+BLINK_1	4	VAR	@FB:36
+		     
+
+;
+
+@V 1 14 0
+uAnalogInput3	5	VAR_EXTERNAL	@TYP:7
+@RV 1		     
+
+;
+
+@V 1 15 0
+uAnalogInput4	6	VAR_EXTERNAL	@TYP:7
+@RV 2		     
+
+;
+
+@V 1 20 0
+INPUT_PRESSURE_CONVERTER_1	7	VAR	@FB:52
+		     
+
+;
+
+@V 1 25 0
+wAnalogOutput1	8	VAR_EXTERNAL	@TYP:18
+@RV 3		     
+
+;
+
+@V 1 26 0
+wAnalogOutput2	9	VAR_EXTERNAL	@TYP:18
+@RV 4		     
+
+;
+
+@V 1 31 0
+OUTPUT_CONVERTER_1	10	VAR	@FB:49
+		     
+
+;
+
+@V 1 32 0
+OUTPUT_CONVERTER_2	11	VAR	@FB:49
+		     
+
+;
+
+@V 1 37 0
+GLOBAL_TIMESTAMP_MS	12	VAR_EXTERNAL	@TYP:10
+@RV 5		     
+
+;
+
+@V 1 42 0
+DATA_RLS_ENCODER_1	13	VAR	@FB:48
+		     
+
+;
+
+@V 1 47 0
+PLC_SYS_TICK_CNT	14	VAR_EXTERNAL	@TYP:4
+@RV 18		     
+
+;
+
+@V 1 48 0
+PLC_TICKS_PER_SEC	15	VAR_EXTERNAL	@TYP:3
+@RV 17		     
+
+;
+
+@V 1 53 0
+PI_CANONICO_1	16	VAR	@FB:40
+		     
+
+;
+
+@V 1 54 0
+ACKERMANN_PI_1	17	VAR	@FB:42
+		     
+
+;
+
+@V 1 55 0
+ADAPTATIVE_PI_1	18	VAR	@FB:46
+		     
+
+;
+
+@V 1 56 0
+PID_CONTROLLER_1	19	VAR	@FB:47
+		     
+
+;
+
+@V 1 61 0
+xStateInhale	20	VAR_EXTERNAL	@TYP:1
+@RV 6		     
+
+;
+
+@V 1 66 0
+VALVE_MANAGER_1	21	VAR	@FB:45
+		     
+
+;
+
+@V 1 71 0
+rOutput	22	VAR_EXTERNAL	@TYP:10
+@RV 7		     
+
+;
+
+@V 1 72 0
+rPressure	23	VAR_EXTERNAL	@TYP:10
+@RV 8		     
+
+;
+
+@V 1 77 0
+GENERADOR_REF_INHALACION_1	24	VAR	@FB:51
+		     
+
+;
+
+@V 1 78 0
+rTauNR	25	VAR	@TYP:10
+		     
+
+;
+
+@V 1 79 0
+ADAPTATIVE_PI_2	26	VAR	@FB:46
+		     
+
+;
+
+@V 1 80 0
+PID_CONTROLLER_2	27	VAR	@FB:47
+		     
+
+;
+
+@V 1 81 0
+rOutput2	28	VAR	@TYP:10
+		     
+
+;
+
+@V 1 82 0
+ACKERMANN_PI_2	29	VAR	@FB:42
+		     
+
+;
+
+@V 1 83 0
+PI_CANONICO_2	30	VAR	@FB:40
+		     
+
+;
+
+@V 1 84 0
+RLS_NO_AUTO_RESET_1	31	VAR	@FB:50
+		     
+
+;
+
+@V 1 85 0
+RLS_NO_AUTO_RESET_2	32	VAR	@FB:50
+		     
+
+;
+
+@V 1 86 0
+rKNR	33	VAR	@TYP:10
+		     
+
+;
+
+@V 1 87 0
+PI_CHR_1	34	VAR	@FB:37
+		     
+
+;
+
+@V 1 88 0
+PI_CHR_2	35	VAR	@FB:37
+		     
+
+;
+

@@ -1,0 +1,46 @@
+(*
+T: FUNCTION_BLOCK VALVE_MANAGER
+FW: NO
+CI#: 45
+QSL: 6
+QVE: 6
+QVPC: 6
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+xIsInspiration	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+xStart	2	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+rInput	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rInput2	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rValveInput	5	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rValveOutput	6	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

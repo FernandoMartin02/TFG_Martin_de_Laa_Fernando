@@ -1,0 +1,40 @@
+(*
+T: FUNCTION_BLOCK INPUT_PRESSURE_CONVERTER
+FW: NO
+CI#: 54
+QSL: 5
+QVE: 5
+QVPC: 5
+QPar: 5
+QFBI: 0
+*)
+@V 1 6 0
+uIN1	1	VAR_INPUT	@TYP:7
+		     
+
+;
+
+@V 1 7 0
+uIN2	2	VAR_INPUT	@TYP:7
+		     
+
+;
+
+@V 1 12 0
+rPressureInput	3	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rPressureOutput	4	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rPressure	5	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

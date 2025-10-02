@@ -1,0 +1,52 @@
+(*
+T: FUNCTION_BLOCK _PREPARE_BUFFER
+FW: NO
+CI#: 87
+QSL: 7
+QVE: 7
+QVPC: 7
+QPar: 4
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+arrBuff	2	VAR_OUTPUT	@TYP:1026
+		     
+
+;
+
+@V 1 16 0
+inputBuff	3	VAR_INPUT	@TYP:1026
+		     
+
+;
+
+@V 1 21 0
+iIndex	4	VAR	@TYP:3
+		     
+
+;
+
+@V 1 22 0
+flag	5	VAR	@TYP:1
+		     
+
+;
+
+@V 1 27 0
+xDone	6	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 32 0
+iIndexExtra	7	VAR	@TYP:3
+		     
+
+;
+

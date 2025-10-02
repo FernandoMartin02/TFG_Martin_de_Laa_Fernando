@@ -1,0 +1,226 @@
+(*
+T: FUNCTION_BLOCK RLS_SURVEILLANCE
+FW: NO
+CI#: 68
+QSL: 36
+QVE: 36
+QVPC: 36
+QPar: 7
+QFBI: 0
+*)
+@V 1 6 0
+iNCiclos	1	VAR_INPUT	@TYP:3
+		     
+@TYP:3# 00#0003
+;
+
+@V 1 11 0
+iStableStreak	2	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 12 0
+iStableCycles	3	VAR	@TYP:3
+		     
+@TYP:3# 00#0003
+;
+
+@V 1 13 0
+iTripStreak	4	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 14 0
+iTripCycles	5	VAR	@TYP:3
+		     
+@TYP:3# 00#0003
+;
+
+@V 1 15 0
+iValidCounter	6	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 20 0
+rK_raw	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rK_avg	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rTau_avg	9	VAR	@TYP:10
+		     
+
+;
+
+@V 1 31 0
+rTau_raw	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 36 0
+rTau_Sum	11	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 37 0
+rK_Sum	12	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 38 0
+rK_Max	13	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+001
+;
+
+@V 1 39 0
+rK_Min	14	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 40 0
+rAlpha	15	VAR	@TYP:10
+		     
+@TYP:10# 3.30000000E-001
+;
+
+@V 1 45 0
+rK	16	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 50 0
+rdK_rel_upd	17	VAR	@TYP:10
+		     
+
+;
+
+@V 1 51 0
+rdTau_rel_upd	18	VAR	@TYP:10
+		     
+
+;
+
+@V 1 52 0
+rdTau_rel	19	VAR	@TYP:10
+		     
+
+;
+
+@V 1 53 0
+rdK_rel	20	VAR	@TYP:10
+		     
+
+;
+
+@V 1 54 0
+rRefK	21	VAR	@TYP:10
+		     
+
+;
+
+@V 1 55 0
+rRefTau	22	VAR	@TYP:10
+		     
+
+;
+
+@V 1 56 0
+rK_Freeze	23	VAR	@TYP:10
+		     
+
+;
+
+@V 1 57 0
+rK_target	24	VAR	@TYP:10
+		     
+
+;
+
+@V 1 58 0
+rTau_target	25	VAR	@TYP:10
+		     
+
+;
+
+@V 1 59 0
+rTau_Freeze	26	VAR	@TYP:10
+		     
+
+;
+
+@V 1 64 0
+rTau	27	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 69 0
+rTau_Max	28	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+001
+;
+
+@V 1 70 0
+rTau_Min	29	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 71 0
+rK_last_valid	30	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 72 0
+rTau_last_valid	31	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 73 0
+xAccepted	32	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 74 0
+rOutlierThreshold	33	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 75 0
+xFrozen	34	VAR	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 80 0
+xReset	35	VAR_INPUT	@TYP:1
+		     
+@TYP:1# 0
+;
+
+@V 1 81 0
+xEndOfCycle	36	VAR_INPUT	@TYP:1
+		     
+@TYP:1# 0
+;
+

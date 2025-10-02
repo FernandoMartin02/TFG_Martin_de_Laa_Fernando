@@ -1,0 +1,42 @@
+(*
+T: FUNCTION_BLOCK CONTROL_PARAMETERS
+FW: NO
+CI#: 70
+QSL: 32
+QVE: 32
+QVPC: 32
+QPar: 32
+QFBI: 0
+*)
+iMode	@IV 1	@TYP:3	VAR_INPUT
+rInput	@IV 27	@TYP:10	VAR_OUTPUT
+rKd	@IV 32	@TYP:10	VAR_OUTPUT
+rKdExpirationAuto	@IV 25	@TYP:10	VAR_INPUT
+rKdExpirationPressure	@IV 16	@TYP:10	VAR_INPUT
+rKdInspirationAuto	@IV 22	@TYP:10	VAR_INPUT
+rKdInspirationPressure	@IV 13	@TYP:10	VAR_INPUT
+rKdInspirationVolume	@IV 19	@TYP:10	VAR_INPUT
+rKi	@IV 30	@TYP:10	VAR_OUTPUT
+rKiExpirationAuto	@IV 24	@TYP:10	VAR_INPUT
+rKiExpirationPressure	@IV 15	@TYP:10	VAR_INPUT
+rKiInspirationAuto	@IV 21	@TYP:10	VAR_INPUT
+rKiInspirationPressure	@IV 12	@TYP:10	VAR_INPUT
+rKiInspirationVolume	@IV 18	@TYP:10	VAR_INPUT
+rKp	@IV 31	@TYP:10	VAR_OUTPUT
+rKpExpirationAuto	@IV 23	@TYP:10	VAR_INPUT
+rKpExpirationPressure	@IV 14	@TYP:10	VAR_INPUT
+rKpInspirationAuto	@IV 20	@TYP:10	VAR_INPUT
+rKpInspirationPressure	@IV 11	@TYP:10	VAR_INPUT
+rKpInspirationVolume	@IV 17	@TYP:10	VAR_INPUT
+rLowLimit	@IV 29	@TYP:10	VAR_OUTPUT
+rMaxPressure	@IV 7	@TYP:10	VAR_INPUT
+rMaxTidalVolume	@IV 9	@TYP:10	VAR_INPUT
+rMinPressure	@IV 10	@TYP:10	VAR_INPUT
+rPeepPressure	@IV 6	@TYP:10	VAR_INPUT
+rPlateauPressure	@IV 5	@TYP:10	VAR_INPUT
+rPressure	@IV 3	@TYP:10	VAR_INPUT
+rRef	@IV 26	@TYP:10	VAR_OUTPUT
+rTidalVolume	@IV 8	@TYP:10	VAR_INPUT
+rUpLimit	@IV 28	@TYP:10	VAR_OUTPUT
+rVolume	@IV 4	@TYP:10	VAR_INPUT
+xIsInspiration	@IV 2	@TYP:1	VAR_INPUT

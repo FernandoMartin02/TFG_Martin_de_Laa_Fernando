@@ -1,0 +1,160 @@
+(*
+T: FUNCTION_BLOCK CYCLE_CONTROL
+FW: NO
+CI#: 63
+QSL: 25
+QVE: 25
+QVPC: 25
+QPar: 17
+QFBI: 1
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+iMode	2	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 8 0
+rPressure	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rPlateauPressure	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rVolume	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rMaxTidalVolume	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rMaxPressure	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rMinPressure	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rTidalVolume	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rPeepPressure	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rTi	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rTe	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+rCurrentTime	13	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+rMainInput	14	VAR	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+rSecondInput	15	VAR	@TYP:10
+		     
+
+;
+
+@V 1 25 0
+rSecondMax	16	VAR	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rSecondMin	17	VAR	@TYP:10
+		     
+
+;
+
+@V 1 27 0
+Phase	18	VAR	@FB:73
+		     
+
+;
+
+@V 1 28 0
+rTimeLimit	19	VAR	@TYP:10
+		     
+
+;
+
+@V 1 33 0
+xIsInspiration	20	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 34 0
+xOpen	21	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 35 0
+xOver	22	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 40 0
+rMainTarget	23	VAR	@TYP:10
+		     
+
+;
+
+@V 1 45 0
+xUnder	24	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 2 8 0
+@T_Code_00	25	VAR	@TYP:3
+		     
+
+;
+

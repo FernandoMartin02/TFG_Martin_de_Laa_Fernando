@@ -1,0 +1,142 @@
+(*
+T: FUNCTION_BLOCK FILTRO_KALMAN_ACTUALIZAD
+FW: NO
+CI#: 71
+QSL: 22
+QVE: 22
+QVPC: 22
+QPar: 14
+QFBI: 0
+*)
+@V 1 6 0
+rY_k	1	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 7 0
+rU_k	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rU_prev	3	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 13 0
+rU_Thresh	4	VAR	@TYP:10
+		     
+@TYP:10# 5.00000000E+000
+;
+
+@V 1 14 0
+rR_eff	5	VAR	@TYP:10
+		     
+
+;
+
+@V 1 19 0
+rX_hat	6	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 20 0
+rYpred_abs	7	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 25 0
+iSpikeCnt	8	VAR	@TYP:3
+		     
+@TYP:3# 00#0000
+;
+
+@V 1 30 0
+iSpikeWin	9	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 35 0
+rP_init	10	VAR_OUTPUT	@TYP:10
+		     
+@TYP:10# 1.00000000E+001
+;
+
+@V 1 40 0
+rQ	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 41 0
+rR	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 46 0
+rK_k	13	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 51 0
+rP_predicted	14	VAR	@TYP:10
+		     
+
+;
+
+@V 1 52 0
+rA	15	VAR	@TYP:10
+		     
+@TYP:10# 9.40000000E-001
+;
+
+@V 1 53 0
+rB	16	VAR	@TYP:10
+		     
+@TYP:10# 1.00000000E-002
+;
+
+@V 1 58 0
+xReset	17	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 59 0
+xEnable	18	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 60 0
+rK_est	19	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 61 0
+rTau_est	20	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 62 0
+rT_cycle	21	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 67 0
+rX_predicted	22	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+

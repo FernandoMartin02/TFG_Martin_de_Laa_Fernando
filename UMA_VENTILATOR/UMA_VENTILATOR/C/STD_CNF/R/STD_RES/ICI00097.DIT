@@ -1,0 +1,76 @@
+(*
+T: FUNCTION_BLOCK _RECEIVE_DATA
+FW: NO
+CI#: 97
+QSL: 11
+QVE: 11
+QVPC: 11
+QPar: 6
+QFBI: 3
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+OUTPUT	2	VAR_OUTPUT	@STR:0
+		     
+
+;
+
+@V 1 16 0
+iConnectionID	3	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 21 0
+SUCCESFUL_DATA	4	VAR	@TYP:1
+		     
+
+;
+
+@V 1 26 0
+xError	5	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 27 0
+DONE	6	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 32 0
+arr_RECEIVED_BYTES	7	VAR	@TYP:1024
+		     
+
+;
+
+@V 1 37 0
+iErrorStatus	8	VAR_OUTPUT	@TYP:3
+		     
+
+;
+
+@V 1 42 0
+IP_URCV_1	9	VAR	@FB:100
+		     
+
+;
+
+@V 1 43 0
+RS_1	10	VAR	@FB:99
+		     
+
+;
+
+@V 1 44 0
+_DECODE_DATA_1	11	VAR	@FB:101
+		     
+
+;
+

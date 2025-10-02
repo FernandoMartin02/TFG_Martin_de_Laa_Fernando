@@ -1,0 +1,130 @@
+(*
+T: FUNCTION_BLOCK PID_CONTROLLER
+FW: NO
+CI#: 47
+QSL: 20
+QVE: 20
+QVPC: 20
+QPar: 14
+QFBI: 0
+*)
+@V 1 6 0
+xStart	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+rInput	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 8 0
+rUpLimit	3	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 9 0
+rLowLimit	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 10 0
+rRef	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rCurrentTime	6	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+rKp	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 13 0
+rKi	8	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 14 0
+rKd	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 15 0
+rOutMax	10	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rIntMax	11	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+rOutMin	12	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+xUpDown	13	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 23 0
+rError	14	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 24 0
+rPrevError	15	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 25 0
+rPrevTime	16	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 26 0
+rIntegral	17	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 27 0
+rDerivative	18	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 28 0
+rDeltaTime	19	VAR	@TYP:10
+		     
+@TYP:10# 0.00000000E+000
+;
+
+@V 1 33 0
+rOutput	20	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

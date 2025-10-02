@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PLCs><PLC BrokerType="3" DTAOutOffset="0" DTAInOffset="1024" Directory="c:\users\usuario\desktop\uni\tfg\uma_ventilator\test_com\c\std_cnf\r\std_res"><DisplayInfo ID="25" DefaultLabel="# INTERBUS 0 . 0 " EquipmentID=""/><Device RemoteBus="0" LocalBus="2"><DisplayInfo ID="30" DefaultLabel="# 2 IB IL AO 2/UI-PAC 0 . 2 " EquipmentID=""/></Device><Device RemoteBus="0" LocalBus="1"><DisplayInfo ID="28" DefaultLabel="# 1 IB IL AI 4/U/0-10-ECO 0 . 1 " EquipmentID=""/></Device></PLC></PLCs>

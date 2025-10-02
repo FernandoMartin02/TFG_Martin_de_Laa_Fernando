@@ -1,0 +1,70 @@
+(*
+T: FUNCTION_BLOCK TAU
+FW: NO
+CI#: 36
+QSL: 10
+QVE: 10
+QVPC: 10
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+rDiff	1	VAR	@TYP:10
+		     
+
+;
+
+@V 1 11 0
+rIn	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 16 0
+rMinTime	3	VAR	@TYP:10
+		     
+
+;
+
+@V 1 21 0
+rStart	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 26 0
+rTau	5	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 31 0
+rPrevTime	6	VAR	@TYP:10
+		     
+
+;
+
+@V 1 36 0
+rCurrentTime	7	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 41 0
+rT	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 46 0
+rTarget	9	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 47 0
+xStart	10	VAR_INPUT	@TYP:1
+		     
+
+;
+

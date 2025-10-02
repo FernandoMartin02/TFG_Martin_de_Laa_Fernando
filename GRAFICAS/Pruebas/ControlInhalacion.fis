@@ -1,0 +1,52 @@
+[System]
+Name='ControlInhalacion'
+Type='mamdani'
+Version=2.0
+NumInputs=2
+NumOutputs=1
+NumRules=9
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='Error'
+Range=[-30 30]
+NumMFs=5
+MF1='Negativo':'gaussmf',[5 -30]
+MF2='NP':'gaussmf',[8 -10]
+MF3='Cero':'gaussmf',[1 0]
+MF4='PP':'gaussmf',[8 10]
+MF5='Positivo':'gaussmf',[5 30]
+
+[Input2]
+Name='DerivadaError'
+Range=[-100 100]
+NumMFs=3
+MF1='Decreciente':'gauss2mf',[4 -40 4 -15]
+MF2='Estable':'gaussmf',[5 0]
+MF3='Creciente':'gauss2mf',[4 15 4 40]
+
+[Output1]
+Name='PresionControl'
+Range=[0 100]
+NumMFs=6
+MF1='RF':'gaussmf',[15 0]
+MF2='RL':'gaussmf',[15 30]
+MF3='Mantener':'gaussmf',[10 50]
+MF4='AML':'gaussmf',[10 65]
+MF5='AL':'gaussmf',[10 80]
+MF6='AF':'gaussmf',[10 100]
+
+[Rules]
+1 3, 2 (1) : 1
+1 1, 1 (1) : 1
+5 1, 5 (1) : 1
+5 3, 6 (1) : 1
+3 2, 3 (1) : 1
+3 3, 2 (1) : 1
+3 1, 5 (1) : 1
+4 3, 4 (1) : 1
+4 1, 4 (1) : 1

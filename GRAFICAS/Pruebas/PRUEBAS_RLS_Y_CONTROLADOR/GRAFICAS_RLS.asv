@@ -1,0 +1,80 @@
+%% INHALACION
+
+% Paso 1: Cargar el archivo CSV
+filename = 'C:\Users\Usuario\Desktop\Uni\TFG\ventilator_server_2.0\csv_output\sensor_data\TEST_RLS_INHALACION.csv'; % Reemplaza con la ruta de tu archivo
+data = readtable(filename); % Lee el archivo como una tabla
+
+K_I = data.K;
+K_I_mean = data.Kmean;
+Tau_I = data.Tau;
+Tau_I_mean = data.Taumean;
+timestamp = data.timestamp;
+
+figure;
+
+% Subplot para K
+subplot(2,1,1);
+plot(timestamp, K_I, 'b-', 'LineWidth', 1.5);
+hold on;
+plot(timestamp, K_I_mean, 'r--', 'LineWidth', 1.5);
+xlabel('Time [s]');
+ylabel('K');
+title('Inhalacion K_I vs K_I_{mean}');
+legend('K_I', 'K_I_{mean}');
+grid on;
+
+% Subplot para Tau
+subplot(2,1,2);
+plot(timestamp, Tau_I, 'b-', 'LineWidth', 1.5);
+hold on;
+plot(timestamp, Tau_I_mean, 'r--', 'LineWidth', 1.5);
+xlabel('Time [s]');
+ylabel('Tau');
+title('Inhalation Tau_I vs Tau_I_{mean}');
+legend('Tau_I', 'Tau_I_{mean}');
+grid on;
+
+%% EXHALACION
+
+%writetable(data, 'data.csv'); % Guarda los datos en un archivo CSV
+filename = 'C:\Users\Usuario\Desktop\Uni\TFG\ventilator_server_2.0\csv_output\sensor_data\TEST_RLS_EXHALACION.csv'; % Reemplaza con la ruta de tu archivo
+data2 = readtable(filename);
+
+K_E = data2.K;
+K_E_mean = data2.Kmean;
+Tau_E = data2.Tau;
+Tau_E_mean = data2.Taumean;
+timestamp = data2.timestamp;
+
+figure;
+
+% Subplot para K
+subplot(2,1,1);
+plot(timestamp, K_E, 'b-', 'LineWidth', 1.5);
+hold on;
+plot(timestamp, K_E_mean, 'r--', 'LineWidth', 1.5);
+xlabel('Time [s]');
+ylabel('K');
+title('Exhalation K_E vs K_E_{mean}');
+legend('K_E', 'K_E_{mean}');
+grid on;
+
+% Subplot para Tau
+subplot(2,1,2);
+plot(timestamp, Tau_E, 'b-', 'LineWidth', 1.5);
+hold on;
+plot(timestamp, Tau_E_mean, 'r--', 'LineWidth', 1.5);
+xlabel('Time [s]');
+ylabel('Tau');
+title('Exhalation Tau_E vs Tau_E_{mean}');
+legend('Tau_E', 'Tau_E_{mean}');
+grid on;
+
+
+%% Comprobacion de los modelos:
+% Elegimos los valores de K en lugar de los calculados a traves de la media
+% ya que son mas estables
+K_Inhalacion = mean(K_I)
+K_Exhalacion = mean(K_E)
+Tau_Inhalacion = mean(K_I)
+Tau_exhalacion = mean(Tau_E)

@@ -1,0 +1,76 @@
+(*
+T: FUNCTION_BLOCK _SEND_DATA
+FW: NO
+CI#: 78
+QSL: 11
+QVE: 11
+QVPC: 11
+QPar: 6
+QFBI: 3
+*)
+@V 1 6 0
+xError	1	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+iErrorStatus	2	VAR_OUTPUT	@TYP:3
+		     
+
+;
+
+@V 1 8 0
+xDone	3	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 13 0
+iConnectionID	4	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 14 0
+strRawData	5	VAR_INPUT	@STR:0
+		     
+
+;
+
+@V 1 15 0
+xStart	6	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 20 0
+IP_USEND_1	7	VAR	@FB:84
+		     
+
+;
+
+@V 1 21 0
+sendBuffer	8	VAR	@TYP:1026
+		     
+
+;
+
+@V 1 22 0
+_PREPARE_BUFFER_1	9	VAR	@FB:87
+		     
+
+;
+
+@V 1 23 0
+arrBuffer	10	VAR	@TYP:1026
+		     
+
+;
+
+@V 1 24 0
+STRING_TO_BUF_1	11	VAR	@FB:86
+		     
+
+;
+
